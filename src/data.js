@@ -52,47 +52,55 @@ export const stack = [
 
 export const skills = [
   {
-    group: 'Frontend',
+    group: 'Frontend Development',
     items: [
-      'React', 'Vite', 'JavaScript', 'TypeScript',
-      'Redux Toolkit', 'Tailwind CSS', 'HTML & CSS'
+      'React.js', 'Next.js', 'JavaScript', 'TypeScript',
+      'Redux Toolkit', 'Tailwind CSS', 'Material UI',
+      'HTML5', 'CSS3', 'Vite', 'Three.js'
     ]
   },
   {
-    group: 'Backend',
+    group: 'Backend Development',
     items: [
-      'Node.js', 'Express', 'REST APIs', 'JWT Auth',
-      'Socket.io', 'Validation', 'BullMQ'
+      'Node.js', 'Express.js', 'REST APIs',
+      'JWT Authentication', 'Socket.io',
+      'BullMQ', 'API Validation'
     ]
   },
   {
-    group: 'Database',
+    group: 'Database & Caching',
     items: [
-      'MongoDB', 'Mongoose', 'Aggregation',
-      'Indexing', 'Redis', 'PostgreSQL','MySQL'
+      'MongoDB', 'PostgreSQL', 'MySQL',
+      'Mongoose', 'Redis', 'Aggregation',
+      'Database Indexing'
     ]
   },
   {
-    group: 'Tools',
+    group: 'DevOps & Development Environment',
     items: [
-      'Git & GitHub', 'Postman', 'Docker',
-      'Vercel', 'Render', 'Linux'
+      'Git & GitHub', 'Docker', 'Postman',
+      'Linux', 'Vercel', 'Render', 'AWS'
     ]
   },
-{
-  group: 'Electrical & Automation',
-  items: [
-    'PLC Programming',
-    'Ladder Logic',
-    'SCADA',
-    'HMI',
-    'VFD',
-    'AutoCAD Electrical'
-  ]
-}
-
+  {
+    group: 'AI & Data Technologies',
+    items: [
+      'Python', 'Machine Learning',
+      'Computer Vision', 'Data Annotation'
+    ]
+  },
+  {
+    group: 'Electrical & Industrial Automation',
+    items: [
+      'PLC Programming',
+      'Ladder Logic (LD)',
+      'Structured Text (ST)',
+      'Function Block Diagram (FBD)',
+      'SCADA', 'HMI', 'VFD', 'Modbus',
+      'AutoCAD Electrical', 'Control Systems'
+    ]
+  }
 ];
-
 
 // My journey — education, development, and professional experience
 export const timeline = [
