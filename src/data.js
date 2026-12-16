@@ -69,7 +69,7 @@ export const skills = [
     group: 'Database',
     items: [
       'MongoDB', 'Mongoose', 'Aggregation',
-      'Indexing', 'Redis', 'PostgreSQL'
+      'Indexing', 'Redis', 'PostgreSQL','MySQL'
     ]
   },
   {
