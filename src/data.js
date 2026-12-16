@@ -1,14 +1,15 @@
-// ─────────────────────────────────────────────
-//  EDIT THIS FILE — all text and links live here
-// ─────────────────────────────────────────────
+
 
 // Switch effects on/off
+
 export const features = {
-  cursor: true,      // custom dot + ring cursor (desktop mouse only)
-  refraction: true,  // "liquid glass" bending on the navbar + hero tiles (Chromium browsers only)
-  loader: true,      // short splash on first visit
-  hero3d: true,      // live 3D object in the hero (loads three.js)
+  cursor: true,       
+  refraction: true,   
+  loader: true,      
+  hero3d: true,      
 }
+
+
 
 export const profile = {
   name: 'ADARSH',
@@ -27,7 +28,7 @@ export const profile = {
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/adarsh-k-154631348 ' },
     { label: 'Twitter', href: 'https://twitter.com/your-username' },
   ],
-  resume: 'https://drive.google.com/file/d/1l_9J0quFmRO9qGyuTcArHuIvNCBeJX6C/view?usp=drive_link', 
+  resume: 'https://drive.google.com/file/d/1CnXrESnwYvF4KT6IsNBK7pWBfNmTwGgv/view?usp=drivesdk', 
 }
 
 // Words that type out under your name in the hero
