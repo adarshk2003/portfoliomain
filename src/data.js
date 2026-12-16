@@ -108,35 +108,39 @@ export const timeline = [
   {
     when: '2021',
     title: 'Started my BCA journey',
-    text: 'Began my Bachelor of Computer Applications, building a foundation in computer science, programming, and software development.'
+    text: 'Began my Bachelor of Computer Applications, developing a strong foundation in programming, computer science, databases, and software development.'
   },
   {
     when: '2024',
-    title: 'Graduated and pursued MERN stack',
-    text: 'Completed my BCA and started learning full-stack web development with MongoDB, Express.js, React.js, and Node.js.'
+    title: 'Graduated and specialised in full-stack development',
+    text: 'Completed my BCA and pursued MERN stack development, focusing on modern frontend technologies, backend architecture, and database management.'
   },
   {
     when: '2024',
-    title: 'Gained hands-on development experience',
-    text: 'Joined Synnefo Solutions as a Full Stack Developer Intern, applying MERN stack skills to real-world application development.'
+    title: 'Full Stack Developer Internship',
+    text: 'Completed a six-month internship at Synnefo Solutions, gaining hands-on experience in full-stack application development, REST APIs, and database integration.'
   },
   {
     when: '2025',
-    title: 'Built Clyro & Vertex',
-    text: 'Developed Clyro, a watch store application, and Vertex, a 3D model showcase using modern web technologies.'
+    title: 'Developed Clyro & Vertex 3D',
+    text: 'Built Clyro, a full-stack e-commerce platform, and Vertex 3D, an interactive 3D model showcase, focusing on responsive interfaces and backend functionality.'
   },
   {
     when: '2025',
-    title: 'Entered industrial electrical engineering',
-    text: 'Took on a Technical Engineer role in the industrial electrical field, gaining practical experience in electrical systems and technical troubleshooting.'
+    title: 'Industrial Electrical Engineering & Automation',
+    text: 'Worked as a Technical Engineer, gaining practical experience in industrial electrical systems, control circuits, and technical troubleshooting. Explored PLC programming and the integration of industrial automation with web-based management systems, real-time monitoring dashboards, and digital control interfaces.'
   },
-
-{
-  when: 'Now',
-  title: 'Building PulseEngine',
-  text: 'Developing an upcoming distributed, real-time incident orchestration and observability platform focused on event processing, incident management, and system reliability.'
-},
-]
+  {
+    when: '2026',
+    title: 'Artificial Intelligence & Computer Vision',
+    text: 'Worked in AI data annotation at Infolks Group, gaining practical experience in computer vision datasets, data quality, and AI model training workflows.'
+  },
+  {
+    when: 'Present',
+    title: 'Building scalable software solutions',
+    text: 'Focused on full-stack development, SaaS applications, backend architecture, and system performance while expanding my expertise in cloud technologies and industrial automation.'
+  }
+];
 
 export const categories = ['All', 'Web', '3D', 'Backend']
 
